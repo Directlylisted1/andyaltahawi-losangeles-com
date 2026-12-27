@@ -8,10 +8,10 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.normpath(os.path.join(HERE, "..", "site", "img"))
 
-INK = (0x1C, 0x19, 0x17)
-PAPER = (0xFA, 0xF9, 0xF7)
-GOLD = (0xE2, 0xA9, 0x4F)
-TERRA = (0xC2, 0x50, 0x2A)
+INK = (0x10, 0x24, 0x3E)
+PAPER = (0xFF, 0xFF, 0xFF)
+GOLD = (0x6F, 0xA0, 0xD8)   # light steel blue (gradient start)
+TERRA = (0x1F, 0x4E, 0x79)  # deep navy (gradient end)
 
 
 def lerp(a, b, t):
@@ -69,9 +69,9 @@ def main():
     W, H = 1200, 630
     card = Image.new("RGB", (W, H), INK)
     gp = card.load()
-    blobs = [((1060, 90), 520, (0xD9, 0x9A, 0x3D), 0.5),
-             ((140, 560), 500, (0xC2, 0x50, 0x2A), 0.45),
-             ((640, 640), 360, (0x14, 0x60, 0x63), 0.3)]
+    blobs = [((1060, 90), 520, (0x46, 0x77, 0xB8), 0.5),
+             ((140, 560), 500, (0x20, 0x54, 0x93), 0.45),
+             ((640, 640), 360, (0x8A, 0x97, 0xA6), 0.3)]
     for y in range(H):
         for x in range(0, W, 3):
             r, g, b = INK
@@ -91,9 +91,9 @@ def main():
     card.paste(mark, (84, 96), mark)
     d = ImageDraw.Draw(card)
     d.text((84, 300), "Andy Altahawi", font=font(78, light=True), fill=PAPER)
-    d.text((88, 404), "Los Angeles  ·  Capital Markets Advisory", font=font(34), fill=(0xE2, 0xA9, 0x4F))
+    d.text((88, 404), "Los Angeles  ·  Capital Markets Advisory", font=font(34), fill=(0x7E, 0xA6, 0xD9))
     d.text((88, 468), "NASDAQ & NYSE Direct Listings  ·  andyaltahawi-losangeles.com",
-           font=font(26), fill=(0xC7, 0xC1, 0xB8))
+           font=font(26), fill=(0xAE, 0xBD, 0xCE))
     # horizon rule at the base
     for x in range(0, W):
         t = x / float(W)

@@ -74,7 +74,7 @@ def logo_mark(uid):
         '<svg class="logo-mark" viewBox="0 0 48 48" width="38" height="38" '
         'xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">'
         '<defs><linearGradient id="sun-%s" x1="0" y1="0" x2="1" y2="1">'
-        '<stop offset="0" stop-color="#E2A94F"/><stop offset="1" stop-color="#C2502A"/>'
+        '<stop offset="0" stop-color="#6FA0D8"/><stop offset="1" stop-color="#1F4E79"/>'
         '</linearGradient></defs>'
         '<circle cx="31.5" cy="16.5" r="10.5" fill="url(#sun-%s)"/>'
         '<path d="M5.5 41 L18.5 8.5 L31.5 41 H24.9 L18.5 24.2 L12.1 41 Z" fill="currentColor"/>'
@@ -251,7 +251,7 @@ def head(title, slug, path):
 <meta name="description" content="%s">
 <meta name="keywords" content="%s">
 <link rel="canonical" href="%s">
-<meta name="theme-color" content="#1C1917">
+<meta name="theme-color" content="#10243E">
 <meta name="geo.region" content="US-CA">
 <meta name="geo.placename" content="Los Angeles">
 <meta property="og:type" content="website">
